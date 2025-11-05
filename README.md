@@ -34,7 +34,7 @@ Users should be able to:
 
 ### Links
 
-- Solution URL: [Github Repository](https://github.com/hhrsnm/browser-extension-manager)
+- Solution URL: [Browser Extension Manager using Tailwind CSS, HTML, CSS, JavaScript](https://www.frontendmentor.io/solutions/browser-extension-manager-using-tailwind-css-html-css-javascript-4XhMi_3_O4)
 - Live Site URL: [Browser Extension Manager](https://browser-extension-manager-hhrsnm.vercel.app/)
 
 ## My process
