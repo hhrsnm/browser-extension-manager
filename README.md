@@ -10,6 +10,8 @@ This is a solution to the [Browser extensions manager UI challenge on Frontend M
   - [Links](#links)
 - [My process](#my-process)
   - [Built with](#built-with)
+  - [What I learned](#what-i-learned)
+  - [Useful resources](#useful-resources)
 - [Author](#author)
 
 ## Overview
@@ -32,8 +34,8 @@ Users should be able to:
 
 ### Links
 
-- Solution URL: [Add solution URL here](https://your-solution-url.com)
-- Live Site URL: [Add live site URL here](https://your-live-site-url.com)
+- Solution URL: [Github Repository](https://github.com/hhrsnm/browser-extension-manager)
+- Live Site URL: [Browser Extension Manager](https://browser-extension-manager-hhrsnm.vercel.app/)
 
 ## My process
 
@@ -44,6 +46,27 @@ Users should be able to:
 - Javascript
 - [Tailwind CSS](https://tailwindcss.com/)
 - Mobile-First Approach
+
+### What I learned
+
+I learned how to use Tailwind CSS, and discovered it makes designing responsive websites incredibly easy and allows me to quickly build complex UIs using its utility-first classes.
+
+```html
+<div class="flex flex-col justify-center gap-4 items-center text-center sm:flex-row sm:justify-between sm:mt-4">
+    ...
+</div>
+```
+
+```css
+@utilities filter-btn {
+  @apply bg-(--color-neutral-0) cursor-pointer rounded-full py-2 px-4  shadow-xs border-2 border-(--color-neutral-200) text-xl text-center  flex justify-center  items-center focus:outline-2 focus:outline-(--color-red-500)
+}
+```
+
+### Useful resources
+
+- [Tailwind CSS Documentation](https://tailwindcss.com/docs/installation/using-vite) - This helped me for implementing tailwind css in the website. It's really understand and I will use it going forward.
+- [MDN Web Docs](https://developer.mozilla.org/en-US/docs/Web/CSS) - This helped me for implementing vanila CSS in the website. I really liked how they put a description and example to each property of CSS.
 
 ## Author
 
