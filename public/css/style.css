@@ -1,0 +1,128 @@
+@font-face {
+    font-family: 'Noto Sans';
+    /* Still use the same family name */
+    src: url('../assets/fonts/NotoSans-VariableFont_wdth,wght.ttf') format('truetype');
+    /* Define the weight range covered by this file */
+    font-weight: 100 900;
+    /* Define the width range covered by this file (if applicable) */
+    font-stretch: 75% 125%;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Noto Sans';
+    /* Still use the same family name */
+    src: url('../assets/fonts/NotoSans-Italic-VariableFont_wdth,wght.ttf') format('truetype');
+    /* Define the weight range covered by this file */
+    font-weight: 100 900;
+    /* Define the width range covered by this file (if applicable) */
+    font-stretch: 75% 125%;
+    font-style: italic;
+    font-display: swap;
+}
+
+:root {
+    /* neutral color */
+    --color-neutral-900: hsl(227, 75%, 14%);
+    --color-neutral-800: hsl(226, 25%, 17%);
+    --color-neutral-700: hsl(225, 23%, 24%);
+    --color-neutral-600: hsl(226, 11%, 37%);
+    --color-neutral-300: hsl(0, 0%, 78%);
+    --color-neutral-200: hsl(217, 61%, 90%);
+    --color-neutral-100: hsl(0, 0%, 93%);
+    --color-neutral-0: hsl(200, 60%, 99%);
+
+    /* red color */
+    --color-red-400: hsl(3, 86%, 64%);
+    --color-red-500: hsl(3, 71%, 56%);
+    --color-red-700: hsl(3, 77%, 44%);
+
+    /* background color */
+    --bg-color: linear-gradient(180deg, #EBF2FC 0%, #EEF8F9 100%);
+}
+
+html.dark {
+    /* background color */
+    --bg-color: linear-gradient(180deg, #040918 0%, #091540 100%);
+    * {
+        color: var(--color-neutral-0);
+    }
+    p {
+    color: var(--color-neutral-300);
+    }
+    label:has(input[type="radio"]:checked) {
+        background-color: var(--color-red-400);
+        color: var(--color-neutral-900);
+        border-color: var(--color-red-400);
+        transition: all 0.3s ease-in-out;
+    }
+
+    label:has(input[type="radio"]:checked):hover {
+        opacity: 1 !important;
+        background-color: var(--color-red-500);
+        border-color: var(--color-red-500);
+    }
+    .switch input:checked+.slider {
+        background-color:var(--color-red-400);
+    }
+    .switch:hover input:checked+.slider {
+    background-color:var(--color-red-500);
+    }
+}
+
+* {
+    font-family: 'Noto Sans', sans-serif;
+    color: var(--color-neutral-900);
+    transition: background-color 0.3s ease, color 0.3s ease, border-color 0.3s ease, color 0.3s ease;
+}
+
+p {
+    color: var(--color-neutral-600);
+}
+
+body {
+    min-height: 100dvh;
+    background-image: var(--bg-color);
+    display: grid;
+    padding: min(4vw, 38px) min(4vw, 16px);
+    gap: 2rem;
+    grid-template-rows: auto auto 1fr;
+}
+
+label:has(input[type="radio"]:checked) {
+    background-color: var(--color-red-700);
+    color: var(--color-neutral-0);
+    border-color: var(--color-red-700);
+    transition: all 0.3s ease-in-out;
+}
+label:has(input[type="radio"]:checked):hover {
+    opacity: 0.8 !important;
+}
+.slider {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    transition: 0.4s;
+}
+
+.slider:before {
+    position: absolute;
+    content: "";
+    translate: 0% -50%;
+    top:50%;
+    left: 5%;
+    aspect-ratio: 1/1;
+    background-color: var(--color-neutral-0);
+    transition: 0.4s;
+}
+
+.switch input:checked+.slider {
+    background-color:var(--color-red-700);
+}
+
+.switch input:checked+.slider:before {
+    transform: translateX(105%);
+}
